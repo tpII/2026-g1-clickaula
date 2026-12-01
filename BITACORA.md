@@ -143,3 +143,11 @@ Se probó el funcionamiento de los dos pulsadores en una sesión completa de jue
 
 ### 24/11/2026
 Se comenzo con las pruebas finales y la redaccion de un borrador de la entrega final 
+
+### 26/11/2026Se corrigió el caso del voto reenviado que cruzaba a la pregunta siguiente en la modalidad anónima, señalado en la devolución del Informe de Avance 2. La lista de secuencias vistas ya no se vacía al abrir cada pregunta: ahora guarda el instante de cada par de identificador y secuencia, de modo que dentro de una ventana de dos segundos la repetición se descarta como reenvío y, pasada esa ventana, se acepta como el voto de un pulsador que se reinició. Las dos cotas están separadas por el tiempo que el firmware reintenta un voto sin confirmar y el que tarda un módulo en arrancar y reconectarse. Quedó cubierto por cuatro pruebas de regresión, dos de ellas nuevas, sobre un total de 78 que corren en menos de un segundo.
+
+
+### 30/11/2026 Se grabó el video de la sesión completa de votación, con los dos pulsadores físicos, la Raspberry Pi como punto de acceso y el voto reflejado en el tablero del coordinador. Se reorganizó el material audiovisual del proyecto en carpetas separadas de Google Drive y se retiraron los archivos comprimidos de la raíz del repositorio, de modo que cada grabación quede accesible desde un enlace directo y reproducible.
+
+
+### 01/12/2026 Se ejecutó la prueba de carga contra el intermediario de la Raspberry Pi, con la computadora del coordinador asociada a la red del aula y publicando contra su dirección fija, en dos corridas de treinta y de ciento cincuenta clientes simulados. En ambas, la totalidad de los votos emitidos quedó registrada en la aplicación, sin pérdidas. Se completó además la redacción del Informe Final, que declara las bajas de la medición de la diferencia de llegada, de la verificación del límite de estaciones asociadas y de las mediciones de consumo, cada una con su fundamento.
